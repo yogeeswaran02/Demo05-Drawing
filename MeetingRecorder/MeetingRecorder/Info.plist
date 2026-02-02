@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleName</key>
+    <string>MeetingRecorder</string>
+    <key>CFBundleIdentifier</key>
+    <string>com.local.meetingrecorder</string>
+    <key>CFBundleVersion</key>
+    <string>1.0</string>
+    <key>CFBundleShortVersionString</key>
+    <string>1.0</string>
+    <key>LSUIElement</key>
+    <true/>
+    <key>NSMicrophoneUsageDescription</key>
+    <string>MeetingRecorder needs microphone access to record your voice during meetings.</string>
+    <key>NSScreenCaptureUsageDescription</key>
+    <string>MeetingRecorder needs screen capture access to record system audio during meetings.</string>
+    <key>NSAppleEventsUsageDescription</key>
+    <string>MeetingRecorder needs automation access to detect active meetings in your browser tabs.</string>
+</dict>
+</plist>
